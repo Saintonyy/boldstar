@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Bold Star Palette */
+  --color-graphite: #0B0F14;
+  --color-cloud: #ECEFF3;
+  --color-steel: #DCE1E7;
+  --color-alloy: #8A939E;
+  --color-lime: #E9FF60;
+
+  /* Semantic Mapping */
+  --color-primary: #E9FF60;
+  --color-primary-container: #0B0F14;
+  --color-on-primary: #0B0F14;
+  
+  --color-secondary: #8A939E;
+  
+  --color-surface: #ECEFF3;
+  --color-on-surface: #0B0F14;
+  --color-on-surface-variant: #8A939E;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #ECEFF3;
+  --color-surface-container: #DCE1E7;
+  --color-surface-container-high: #DCE1E7;
+  --color-surface-container-highest: #C5CBD4;
+  --color-surface-dim: #DCE1E7;
+  
+  --color-outline: #8A939E;
+  --color-outline-variant: #DCE1E7;
+
+  --font-headline: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer utilities {
+  .neomorph-raised {
+    box-shadow: 4px 4px 12px var(--color-steel), -4px -4px 12px #ffffff;
+  }
+  .neomorph-recessed {
+    box-shadow: inset 3px 3px 6px var(--color-steel), inset -3px -3px 6px #ffffff;
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+  min-height: 100dvh;
+}
